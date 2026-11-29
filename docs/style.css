@@ -38,9 +38,9 @@ th,td{text-align:left;padding:.5rem .75rem .5rem 0;border-bottom:1px solid var(-
 .legal{margin-top:3rem}
 footer{margin-top:7rem;padding-top:1.25rem;border-top:1px solid var(--border)}
 footer p{color:var(--foreground)}
-.hand{font-family:"Caveat",cursive;font-weight:500}
+.hand{font-weight:600}
 .hand.big{font-size:1.5rem;line-height:2rem}
-.hand.small{font-size:1.125rem;line-height:1.75rem;color:var(--muted-foreground)}
+.hand.small{font-size:1rem;line-height:1.5rem;font-weight:400;color:var(--muted-foreground)}
 footer nav{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;font-size:.875rem}
 footer nav a{text-decoration:none}
 footer nav a:hover{text-decoration:underline}
